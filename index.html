@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chicken Sim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="hud" aria-label="Spilmenu">
+    <section class="panel top-panel">
+      <div class="title-row">
+        <h1>Chicken Sim</h1>
+        <div class="day-pill" id="dayDisplay">Dag 1</div>
+      </div>
+      <div class="stats">
+        <div class="stat"><label>Penge</label><strong id="moneyDisplay">$0</strong></div>
+        <div class="stat"><label>Høns</label><strong id="chickenDisplay">1</strong></div>
+        <div class="stat"><label>Æg</label><strong id="eggDisplay">0</strong></div>
+        <div class="stat"><label>Værdi</label><strong id="eggValueDisplay">$10</strong></div>
+      </div>
+    </section>
+
+    <section class="panel actions">
+      <button id="buyChicken">Køb høne ($50)</button>
+      <button id="buildCoop" class="gold">Byg hønsehus ($150)</button>
+      <button id="upgradeCoop" class="secondary">Udvid hønsehus ($220)</button>
+      <button id="buyFeed" class="secondary">Bedre foder ($120)</button>
+      <button id="collectCoop" class="gold">Tøm hønsehus</button>
+    </section>
+
+    <section class="panel log" id="eventLog">Klik på æg på græsset. Byg hønsehus for at samle æg automatisk.</section>
+
+    <section class="utility-actions" aria-label="Spilindstillinger">
+      <button id="saveGame" type="button">Gem</button>
+      <button id="resetGame" type="button" class="danger">Nulstil</button>
+    </section>
+  </main>
+
+  <div class="toast" id="hint">Træk med musen for at dreje kameraet. Klik på æg, kasser og hønsehuset.</div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  
+  <!-- Spillet startes herfra som et modul -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
